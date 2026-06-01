@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="assets/css/style.css" />
   <link
     rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    href="assets/css/swiper-bundle.min.css"
   />
   <script src="assets/js/tailwindcss.js"></script>
   <script src="assets/js/lucide.min.js"></script>
@@ -36,9 +36,9 @@
   />
   <meta
     property="og:image"
-    content="https://yourdomain.com/assets/images/share-logo.png"
+    content="https://rvadaertisingdemo.netlify.app/assets/images/share-logo.png"
   />
-  <meta property="og:url" content="https://yourdomain.com" />
+  <meta property="og:url" content="https://rvadaertisingdemo.netlify.app" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="RV Advertising" />
 
@@ -51,7 +51,7 @@
   />
   <meta
     name="twitter:image"
-    content="https://yourdomain.com/assets/images/share-logo.png"
+    content="https://rvadaertisingdemo.netlify.app/assets/images/share-logo.png"
   />
 
   <body>
@@ -493,37 +493,6 @@
           </svg>
         </div>
       </div>
-
-      <style>
-        .swiper-slide {
-          position: relative;
-        }
-
-        .swiper-slide::before {
-          position: absolute;
-          background: #000;
-          left: 0;
-          top: 0;
-          content: "";
-          width: 100%;
-          height: 100%;
-          opacity: 0.8;
-        }
-
-        .swiper-pagination-custom .swiper-pagination-bullet {
-          width: 10px;
-          height: 10px;
-          background: #666;
-          opacity: 1;
-          transition: all 0.3s ease;
-          border-radius: 999px;
-        }
-
-        .swiper-pagination-custom .swiper-pagination-bullet-active {
-          width: 60px;
-          background: red;
-        }
-      </style>
     </section>
 
     <!--about-->
@@ -1144,21 +1113,6 @@
               </svg>
             </div>
           </div>
-          <style>
-            .swiper-pagination-custom .swiper-pagination-bullet {
-              width: 10px;
-              height: 10px;
-              background: #666;
-              opacity: 1;
-              transition: all 0.3s ease;
-              border-radius: 999px;
-            }
-
-            .swiper-pagination-custom .swiper-pagination-bullet-active {
-              width: 60px;
-              background: red;
-            }
-          </style>
         </div>
       </div>
     </section>
@@ -1330,7 +1284,7 @@
             class="relative lg:absolute lg:right-12 xl:right-12 mt-8 lg:mt-0 lg:bottom-0"
           >
             <img
-              src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=800"
+              src="assets/images/adv-img.jfif"
               alt="Consultation Team"
               class="w-full max-w-md lg:w-[400px] xl:w-[460px] h-[460px] md:h-[460px] object-cover rounded-t-2xl shadow-xl"
             />
@@ -1808,21 +1762,6 @@
             </svg>
           </div>
         </div>
-        <style>
-          .swiper-pagination-custom .swiper-pagination-bullet {
-            width: 10px;
-            height: 10px;
-            background: #666;
-            opacity: 1;
-            transition: all 0.3s ease;
-            border-radius: 999px;
-          }
-
-          .swiper-pagination-custom .swiper-pagination-bullet-active {
-            width: 60px;
-            background: red;
-          }
-        </style>
       </div>
     </section>
 
@@ -2046,28 +1985,13 @@
               </svg>
             </div>
           </div>
-          <style>
-            .swiper-pagination-custom .swiper-pagination-bullet {
-              width: 10px;
-              height: 10px;
-              background: #666;
-              opacity: 1;
-              transition: all 0.3s ease;
-              border-radius: 999px;
-            }
-
-            .swiper-pagination-custom .swiper-pagination-bullet-active {
-              width: 60px;
-              background: red;
-            }
-          </style>
         </div>
       </section>
 
     <!--Valuable Client-->
     <section id="clients" class="lg:py-24 py-16 bg-white overflow-hidden">
       <div class="container mx-auto px-6 text-center mb-12">
-        <h2 class="text-5xl font-black    font-black tracking-tighter mb-2">
+        <h2 class="text-5xl  text-black  font-black tracking-tighter mb-2">
           Our Valuable <span class="text-brand-red">Clients</span>
         </h2>
         <div class="w-24 h-1.5 bg-brand-red mx-auto"></div>
@@ -2445,141 +2369,10 @@
         <i class="fas fa-plus"></i>
       </div>
     </div>
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/js/swiper-bundle.min.js"></script>
+    <script src="assets/js/main-new.js"></script>
     <script src="assets/js/main.js"></script>
 
-    <script>
-      var swiper = new Swiper(".cardSwiper", {
-        loop: true,
-        spaceBetween: 20,
-
-        autoplay: {
-          delay: 2500,
-          disableOnInteraction: false,
-        },
-
-        pagination: {
-          el: ".swiper-pagination-custom",
-          clickable: true,
-        },
-
-        navigation: {
-          nextEl: ".swiper-button-next-custom",
-          prevEl: ".swiper-button-prev-custom",
-        },
-
-        breakpoints: {
-          767: {
-            slidesPerView: 1,
-          },
-          768: {
-            slidesPerView: 2,
-          },
-          1024: {
-            slidesPerView: 4,
-          },
-        },
-      });
-    </script>
-    <script>
-      var swiper = new Swiper(".testtSwiper", {
-        loop: true,
-        spaceBetween: 20,
-
-        autoplay: {
-          delay: 2500,
-          disableOnInteraction: false,
-        },
-
-        pagination: {
-          el: ".swiper-pagination-custom",  
-          clickable: true,
-        },
-
-        navigation: {
-          nextEl: ".swiper-button-next-custom",
-          prevEl: ".swiper-button-prev-custom",
-        },
-
-        breakpoints: {
-          767: {
-            slidesPerView: 1,
-          },
-          768: {
-            slidesPerView: 2,
-          },
-          1024: {
-            slidesPerView: 4,
-          },
-        },
-      });
-    </script>
-    <script>
-      var swiper = new Swiper(".galleySwiper", {
-        loop: true,
-        spaceBetween: 20,
-
-        autoplay: {
-          delay: 2500,
-          disableOnInteraction: false,
-        },
-
-        // pagination: {
-        //   el: ".swiper-pagination-custom",
-        //   clickable: true,
-        // },
-
-        navigation: {
-          nextEl: ".swiper-button-next-custom",
-          prevEl: ".swiper-button-prev-custom",
-        },
-
-        breakpoints: {
-          767: {
-            slidesPerView: 1,
-          },
-          768: {
-            slidesPerView: 1,
-          },
-          1024: {
-            slidesPerView: 2,
-            spaceBetween: 50,
-          },
-        },
-      });
-    </script>
-    <script>
-      document.getElementById("year").textContent = new Date().getFullYear();
-    </script>
-    <script>
-      var swiper = new Swiper(".homeSwiper", {
-        loop: true,
-        slidesPerView: 1,
-        spaceBetween: 0,
-
-        autoplay: {
-          delay: 3000,
-          disableOnInteraction: false,
-        },
-
-        pagination: {
-          el: ".swiper-pagination-custom",
-          clickable: true,
-        },
-
-        navigation: {
-          nextEl: ".swiper-button-next-custom",
-          prevEl: ".swiper-button-prev-custom",
-        },
-
-        effect: "fade",
-        fadeEffect: {
-          crossFade: true,
-        },
-
-        speed: 1000,
-      });
-    </script>
 
     <script>
       document.addEventListener("DOMContentLoaded", () => {
